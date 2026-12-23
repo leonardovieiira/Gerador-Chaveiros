@@ -1,0 +1,9 @@
+numpy
+opencv-python
+scikit-image
+shapely
+trimesh
+mapbox-earcut
+pillow
+matplotlib
+scipy
